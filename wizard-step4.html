@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Radiographic Analysis</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="wizard-step4.css">
+</head>
+
+<body>
+
+<!-- BG -->
+<div class="bg-layer">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+</div>
+
+<div class="container-fluid main-container">
+
+<!-- HEADER -->
+<div class="topbar">
+  <div class="left">
+    <a href="wizard-step3.html" class="back-btn"><i class="bi bi-arrow-left"></i></a>
+    <div>
+      <h2>Radiographic Analysis</h2>
+      <p>Step 4 of 6 • Imaging Assessment</p>
+    </div>
+  </div>
+
+  <span class="badge-step">STEP 4</span>
+</div>
+
+<!-- PROGRESS -->
+<div class="progress-wrapper">
+  <div class="progress">
+    <div class="progress-bar" style="width:66%"></div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="row g-4 content-area">
+
+<!-- LEFT PANEL -->
+<div class="col-lg-4">
+  <div class="info-card">
+    <h4>Clinical Insight</h4>
+    <p>
+      Radiographic analysis helps evaluate bone density, pathology, and implant feasibility.
+    </p>
+
+    <ul>
+      <li>Bone density assessment</li>
+      <li>Lesion detection</li>
+      <li>Implant planning support</li>
+    </ul>
+
+    <div class="highlight-box">
+      <i class="bi bi-image"></i>
+      <span>AI scans X-rays & CBCT images</span>
+    </div>
+  </div>
+</div>
+
+<!-- RIGHT PANEL -->
+<div class="col-lg-8">
+<div class="form-card">
+
+<form id="form4">
+
+<h4 class="section-title">Imaging Type</h4>
+
+<div class="toggle-grid">
+
+<div class="toggle-card">
+  <span>X-Ray</span>
+  <input type="checkbox">
+</div>
+
+<div class="toggle-card">
+  <span>CBCT Scan</span>
+  <input type="checkbox">
+</div>
+
+<div class="toggle-card">
+  <span>OPG</span>
+  <input type="checkbox">
+</div>
+
+</div>
+
+<h4 class="section-title mt-4">Observations</h4>
+
+<div class="toggle-grid">
+
+<div class="toggle-card">
+  <span>Bone Loss</span>
+  <input type="checkbox">
+</div>
+
+<div class="toggle-card">
+  <span>Lesions</span>
+  <input type="checkbox">
+</div>
+
+<div class="toggle-card">
+  <span>Impacted Tooth</span>
+  <input type="checkbox">
+</div>
+
+</div>
+
+<h4 class="section-title mt-4">Upload Images</h4>
+
+<div class="upload-section">
+  <div class="upload-item">
+    <input type="file" id="cbct" class="file-input" accept="image/*">
+    <label for="cbct" class="upload-label">
+      <i class="bi bi-cloud-upload"></i>
+      <div class="upload-title">CBCT Scan</div>
+      <div class="upload-text">Tap to upload or drag file</div>
+    </label>
+  </div>
+
+  <div class="upload-item">
+    <input type="file" id="opg" class="file-input" accept="image/*">
+    <label for="opg" class="upload-label">
+      <i class="bi bi-cloud-upload"></i>
+      <div class="upload-title">OPG (Panoramic)</div>
+      <div class="upload-text">Tap to upload or drag file</div>
+    </label>
+  </div>
+
+  <div class="upload-item">
+    <input type="file" id="intraoral" class="file-input" accept="image/*">
+    <label for="intraoral" class="upload-label">
+      <i class="bi bi-cloud-upload"></i>
+      <div class="upload-title">Intraoral Photos</div>
+      <div class="upload-text">Tap to upload or drag file</div>
+    </label>
+  </div>
+</div>
+
+<h4 class="section-title mt-4">Notes</h4>
+<textarea class="input" rows="3" placeholder="Enter radiographic notes..."></textarea>
+
+<!-- ACTION -->
+<div class="actions">
+  <a href="wizard-step3.html" class="btn-cancel">Back</a>
+  <button type="submit" class="btn-next">Continue</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<script src="wizard-step4.js"></script>
+</body>
+</html>

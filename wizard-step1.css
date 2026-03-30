@@ -1,0 +1,229 @@
+:root{
+  --primary:#34a8a8;
+  --dark:#1a3352;
+  --bg:linear-gradient(135deg,#eef7f9,#dce9f3);
+}
+
+body{
+  font-family:'Segoe UI', sans-serif;
+  background:var(--bg);
+  margin:0;
+  font-weight: 600;
+}
+
+/* Background */
+.bg-layer{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+.orb{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(100px);
+  opacity:0.3;
+}
+.orb1{width:300px;height:300px;background:#34a8a8;top:0;left:0;}
+.orb2{width:400px;height:400px;background:#1a3352;bottom:0;right:0;}
+
+/* HEADER */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+  align-items:center;
+}
+
+.topbar h2{
+  font-weight:800;
+  color:var(--dark);
+}
+
+.topbar p{
+  margin:0;
+  color:#777;
+  font-weight: 700;
+}
+
+.badge-step{
+  background: linear-gradient(135deg, #34a8a8, #1a3352);
+  color:white;
+  padding: 10px 18px;
+  border-radius:20px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  box-shadow: 0 6px 12px rgba(52, 168, 168, 0.3);
+}
+
+/* PROGRESS */
+.progress-wrapper{
+  padding:0 20px;
+}
+.progress{
+  height:8px;
+  border-radius:20px;
+}
+.progress-bar{
+  background:linear-gradient(90deg,#34a8a8,#1a3352);
+}
+
+/* CONTENT */
+.content-area{
+  padding:20px;
+}
+
+/* INFO CARD */
+.info-card{
+  background: rgba(255, 255, 255, 0.9);
+  padding:25px;
+  border-radius:20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(52, 168, 168, 0.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h4{
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.info-card p {
+  font-weight: 700;
+  color: #4a5f7f;
+}
+
+.info-card ul {
+  font-weight: 700;
+  color: #4a5f7f;
+}
+
+.highlight-box{
+  margin-top:20px;
+  padding: 12px;
+  background: linear-gradient(135deg, rgba(52, 168, 168, 0.12), rgba(26, 51, 82, 0.08));
+  border-radius:10px;
+  border-left: 4px solid #34a8a8;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+/* FORM CARD */
+.form-card{
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(52, 168, 168, 0.15);
+  padding:30px;
+  border-radius:20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.section-title{
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+/* INPUTS */
+.label{
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: var(--dark);
+  display: block;
+}
+
+.input{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:1.5px solid #ccc;
+  transition:0.3s;
+  font-weight: 600;
+}
+
+.input:focus{
+  border-color:var(--primary);
+  box-shadow:0 0 10px rgba(52,168,168,0.3);
+}
+
+/* BUTTONS */
+.actions{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:30px;
+  gap: 12px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--dark);
+  cursor: pointer;
+  font-weight: 800;
+  padding: 8px;
+}
+
+.back-btn {
+  font-size: 20px;
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+}
+
+.btn-next{
+  background: linear-gradient(135deg, #34a8a8, #1a3352);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 16px rgba(52, 168, 168, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-next:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(52, 168, 168, 0.4);
+}
+
+.btn-next:active {
+  transform: translateY(0);
+}
+
+.btn-cancel{
+  background: white;
+  color: var(--dark);
+  padding: 14px 32px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 800;
+  border: 2px solid #34a8a8;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 1rem;
+}
+
+.btn-cancel:hover {
+  background: #f4fbff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(52, 168, 168, 0.2);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .topbar{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}

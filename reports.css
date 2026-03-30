@@ -1,0 +1,145 @@
+:root {
+  --primary-teal: #34a8a8;
+  --medical-blue: #1a3352;
+
+  --text-dark: #13283e;
+  --text-muted: #6a8093;
+
+  --line-soft: #dbe5ed;
+
+  --gradient-main: linear-gradient(135deg,#34a8a8,#1a3352);
+  --gradient-bg: linear-gradient(135deg,#eef7f9,#dce9f3);
+
+  --shadow-soft: 0 12px 30px rgba(26,51,82,0.08);
+}
+
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--gradient-bg);
+  color: var(--text-dark);
+}
+
+/* BACKGROUND */
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(30px);
+}
+
+.orb-1 { width: 300px; height: 300px; background: rgba(52,168,168,0.2); top: 0; left: 0; }
+.orb-2 { width: 300px; height: 300px; background: rgba(26,51,82,0.2); top: 10%; right: 0; }
+.orb-3 { width: 300px; height: 300px; background: rgba(52,168,168,0.2); bottom: 0; left: 30%; }
+
+/* LAYOUT */
+.app-layout {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  padding: 20px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(20px);
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--medical-blue);
+}
+
+.sidebar a.active {
+  background: var(--gradient-main);
+  color: white;
+}
+
+/* MAIN */
+.main-area {
+  flex: 1;
+  padding: 20px;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.4);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 20px;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.top-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.btn-primary-premium {
+  background: var(--gradient-main);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-secondary-premium {
+  background: white;
+  border: 1px solid var(--line-soft);
+  padding: 10px 18px;
+  border-radius: 12px;
+}
+
+/* GRID */
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.report-card {
+  background: rgba(255,255,255,0.7);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* NAV */
+.bottom-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-back {
+  text-decoration: none;
+  color: var(--medical-blue);
+}
+
+.btn-next {
+  background: var(--gradient-main);
+  padding: 10px 18px;
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+}

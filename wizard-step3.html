@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blood Investigation</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="wizard-step3.css">
+</head>
+
+<body>
+
+<!-- BG -->
+<div class="bg-layer">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+</div>
+
+<div class="container-fluid main-container">
+
+<!-- HEADER -->
+<div class="topbar">
+  <div class="left">
+    <a href="wizard-step2.html" class="back-btn"><i class="bi bi-arrow-left"></i></a>
+    <div>
+      <h2>Blood Investigation</h2>
+      <p>Step 3 of 6 • Laboratory Analysis</p>
+    </div>
+  </div>
+
+  <span class="badge-step">STEP 3</span>
+</div>
+
+<!-- PROGRESS -->
+<div class="progress-wrapper">
+  <div class="progress">
+    <div class="progress-bar" style="width:50%"></div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="row g-4 content-area">
+
+<!-- LEFT SIDE (MEDICAL STORY) -->
+<div class="col-lg-4">
+  <div class="info-card">
+    <h4>Clinical Interpretation</h4>
+    <p>
+      Blood parameters play a crucial role in evaluating patient readiness for prosthodontic procedures and implant placement.
+    </p>
+
+    <ul>
+      <li>Hemoglobin indicates oxygen supply</li>
+      <li>WBC reflects infection status</li>
+      <li>Platelets support clotting</li>
+      <li>Blood sugar impacts healing</li>
+    </ul>
+
+    <div class="highlight-box">
+      <i class="bi bi-heart-pulse"></i>
+      <span>AI analyzes these values for risk prediction</span>
+    </div>
+  </div>
+</div>
+
+<!-- RIGHT SIDE (FORM) -->
+<div class="col-lg-8">
+<div class="form-card">
+
+<form id="form3">
+
+<h4 class="section-title">Blood Parameters</h4>
+
+<div class="row g-3">
+
+<div class="col-md-6">
+  <input type="number" class="input" id="hb" placeholder="Hemoglobin (g/dL)">
+</div>
+
+<div class="col-md-6">
+  <input type="number" class="input" id="wbc" placeholder="WBC Count">
+</div>
+
+<div class="col-md-6">
+  <input type="number" class="input" id="platelet" placeholder="Platelet Count">
+</div>
+
+<div class="col-md-6">
+  <input type="number" class="input" id="sugar" placeholder="Blood Sugar">
+</div>
+
+</div>
+
+<h4 class="section-title mt-4">Risk Indicators</h4>
+
+<div class="toggle-grid">
+
+<div class="toggle-card">
+  <span>Anemia</span>
+  <input type="checkbox" id="anemia">
+</div>
+
+<div class="toggle-card">
+  <span>Diabetes Risk</span>
+  <input type="checkbox">
+</div>
+
+<div class="toggle-card">
+  <span>Bleeding Disorder</span>
+  <input type="checkbox">
+</div>
+
+<div class="toggle-card">
+  <span>Infection Risk</span>
+  <input type="checkbox">
+</div>
+
+</div>
+
+<h4 class="section-title mt-4">Doctor Observations</h4>
+
+<textarea class="input" rows="3" id="notes" placeholder="Enter clinical notes..."></textarea>
+
+<!-- ACTION -->
+<div class="actions">
+  <a href="wizard-step2.html" class="btn-cancel">Back</a>
+  <button type="button" class="btn-next" id="continueBtn" onclick="goNext(); return false;">Continue</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<script src="wizard-step3.js"></script>
+</body>
+</html>

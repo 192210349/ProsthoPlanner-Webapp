@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile • ProsthoPlanner</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+<!-- Background -->
+<div class="app-bg">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+</div>
+
+<div class="app-layout">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <div class="brand">
+    <i class="bi bi-heart-pulse-fill"></i>
+    <div>
+      <h5>ProsthoPlanner</h5>
+      <small>AI Dental Workspace</small>
+    </div>
+  </div>
+
+  <nav>
+    <a href="dashboard.html"><i class="bi bi-grid"></i> Dashboard</a>
+    <a href="patients.html"><i class="bi bi-people"></i> Patients</a>
+    <a href="ai-dashboard.html"><i class="bi bi-cpu"></i> AI</a>
+    <a href="treatment-plans.html"><i class="bi bi-clipboard2-pulse"></i> Plans</a>
+    <a href="profile.html" class="active"><i class="bi bi-person"></i> Profile</a>
+  </nav>
+</aside>
+
+<!-- Main -->
+<main class="main-area">
+
+<!-- Topbar -->
+<div class="topbar">
+  <div>
+    <p class="label">Account Center</p>
+    <h2>Doctor Profile</h2>
+  </div>
+</div>
+
+<!-- Profile Card -->
+<div class="profile-card">
+
+  <div class="profile-left">
+    <div class="avatar">
+      <i class="bi bi-person-circle"></i>
+    </div>
+
+    <div>
+      <h3>Dr. Charitha S</h3>
+      <p>Prosthodontist • MDS • 5+ Years Experience</p>
+      <span class="badge-status">Active Account</span>
+    </div>
+  </div>
+
+  <div class="profile-stats">
+    <div class="stat">
+      <h4>124</h4>
+      <span>Patients</span>
+    </div>
+    <div class="stat">
+      <h4>58</h4>
+      <span>Cases</span>
+    </div>
+    <div class="stat">
+      <h4>92%</h4>
+      <span>Success</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- Menu -->
+<div class="menu-grid">
+
+<a href="edit-profile.html" class="menu-card">
+  <i class="bi bi-pencil-square"></i>
+  <div>
+    <h6>Edit Profile</h6>
+    <p>Update professional details</p>
+  </div>
+</a>
+
+<a href="change-password.html" class="menu-card">
+  <i class="bi bi-shield-lock"></i>
+  <div>
+    <h6>Change Password</h6>
+    <p>Enhance account security</p>
+  </div>
+</a>
+
+<a href="privacy.html" class="menu-card">
+  <i class="bi bi-file-earmark-lock"></i>
+  <div>
+    <h6>Privacy & Terms</h6>
+    <p>Policies & compliance</p>
+  </div>
+</a>
+
+<a href="about.html" class="menu-card">
+  <i class="bi bi-info-circle"></i>
+  <div>
+    <h6>About App</h6>
+    <p>Platform overview</p>
+  </div>
+</a>
+
+<a href="#" class="menu-card danger" id="logoutBtn">
+  <i class="bi bi-box-arrow-right"></i>
+  <div>
+    <h6>Logout</h6>
+    <p>Securely sign out</p>
+  </div>
+</a>
+
+<a href="#" class="menu-card danger" id="deleteBtn">
+  <i class="bi bi-trash"></i>
+  <div>
+    <h6>Delete Account</h6>
+    <p>Permanently remove account</p>
+  </div>
+</a>
+
+</div>
+
+</main>
+</div>
+
+<!-- JS -->
+<script src="profile.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+:root{
+  --primary:#34a8a8;
+  --dark:#1a3352;
+  --gradient:linear-gradient(135deg,#34a8a8,#1a3352);
+}
+
+/* Body */
+body{
+  margin:0;
+  font-family:'Segoe UI';
+  background:linear-gradient(135deg,#eef7f9,#dce9f3);
+  min-height:100vh;
+}
+
+/* Background */
+.app-bg .orb{
+  position:fixed;
+  border-radius:50%;
+  filter:blur(70px);
+  opacity:0.3;
+}
+.orb1{width:300px;height:300px;background:#34a8a8;top:0;left:0;}
+.orb2{width:400px;height:400px;background:#1a3352;top:30%;right:0;}
+.orb3{width:300px;height:300px;background:#5cd6d6;bottom:0;left:30%;}
+
+/* Layout */
+.app-layout{
+  display:flex;
+  min-height:100vh;
+}
+
+/* Sidebar */
+.sidebar{
+  width:240px;
+  padding:20px;
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(20px);
+}
+
+.sidebar nav a{
+  display:block;
+  padding:10px;
+  text-decoration:none;
+  color:var(--dark);
+  border-radius:10px;
+}
+
+.sidebar nav a.active{
+  background:var(--gradient);
+  color:#fff;
+}
+
+/* Main */
+.main-area{
+  flex:1;
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+}
+
+/* Topbar */
+.topbar{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.back-btn{
+  font-size:20px;
+  color:var(--dark);
+}
+
+/* Content wrapper */
+.content-wrapper{
+  flex:1;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+}
+
+/* Cards */
+.content-card{
+  background:rgba(255,255,255,0.6);
+  backdrop-filter:blur(20px);
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.content-card:hover{
+  transform:translateY(-5px);
+}
+
+.content-card h4{
+  color:var(--dark);
+  margin-bottom:10px;
+}
+
+.content-card p{
+  color:#6a8093;
+  line-height:1.7;
+}
+
+/* Bottom Buttons */
+.bottom-actions{
+  margin-top:20px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.btn-back{
+  padding:10px 20px;
+  background:#eee;
+  border-radius:10px;
+  text-decoration:none;
+  color:#333;
+}
+
+.btn-next{
+  padding:10px 20px;
+  background:var(--gradient);
+  color:white;
+  border-radius:10px;
+  text-decoration:none;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .content-wrapper{
+    grid-template-columns:1fr;
+  }
+}

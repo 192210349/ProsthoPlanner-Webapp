@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Treatment Planning</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="wizard-step5.css">
+</head>
+
+<body>
+
+<!-- BG -->
+<div class="bg-layer">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+</div>
+
+<div class="container-fluid main-container">
+
+<!-- HEADER -->
+<div class="topbar">
+  <div class="left">
+    <a href="wizard-step4.html" class="back-btn"><i class="bi bi-arrow-left"></i></a>
+    <div>
+      <h2>Treatment Planning</h2>
+      <p>Step 5 of 6 • Planning Inputs</p>
+    </div>
+  </div>
+
+  <span class="badge-step">STEP 5</span>
+</div>
+
+<!-- PROGRESS -->
+<div class="progress-wrapper">
+  <div class="progress">
+    <div class="progress-bar" style="width:83%"></div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="row g-4 content-area">
+
+<!-- LEFT PANEL -->
+<div class="col-lg-4">
+  <div class="info-card">
+    <h4>Planning Importance</h4>
+    <p>
+      Treatment planning defines the prosthodontic strategy based on clinical and radiographic inputs.
+    </p>
+
+    <ul>
+      <li>Implant positioning</li>
+      <li>Material selection</li>
+      <li>Prosthetic design</li>
+    </ul>
+
+    <div class="highlight-box">
+      <i class="bi bi-cpu"></i>
+      <span>AI optimizes treatment suggestions</span>
+    </div>
+  </div>
+</div>
+
+<!-- RIGHT PANEL -->
+<div class="col-lg-8">
+<div class="form-card">
+
+<form id="form5">
+
+<h4 class="section-title">Treatment Type</h4>
+
+<select class="input">
+  <option>Select Treatment</option>
+  <option>Implant Supported</option>
+  <option>Removable Prosthesis</option>
+  <option>Fixed Bridge</option>
+</select>
+
+<h4 class="section-title mt-4">Implant Preference</h4>
+
+<div class="toggle-grid">
+  <div class="toggle-card">
+    <span>Single Implant</span>
+    <input type="checkbox">
+  </div>
+  <div class="toggle-card">
+    <span>Multiple Implants</span>
+    <input type="checkbox">
+  </div>
+  <div class="toggle-card">
+    <span>Full Arch</span>
+    <input type="checkbox">
+  </div>
+</div>
+
+<h4 class="section-title mt-4">Material Selection</h4>
+
+<select class="input">
+  <option>Select Material</option>
+  <option>Zirconia</option>
+  <option>Metal Ceramic</option>
+  <option>Acrylic</option>
+</select>
+
+<h4 class="section-title mt-4">Additional Notes</h4>
+<textarea class="input" rows="3" placeholder="Enter planning notes..."></textarea>
+
+<!-- ACTION -->
+<div class="actions">
+  <a href="wizard-step4.html" class="btn-cancel">Back</a>
+  <button type="submit" class="btn-next">Continue</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<script src="wizard-step5.js"></script>
+</body>
+</html>

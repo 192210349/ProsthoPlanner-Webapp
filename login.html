@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Sign In | ProsthoPlanner</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Login CSS -->
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="login-bg">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg premium-nav">
+        <a class="navbar-brand brand-wrap" href="index.html">
+          <div class="brand-icon">
+            <i class="bi bi-heart-pulse-fill"></i>
+          </div>
+          <div>
+            <h1 class="brand-name">ProsthoPlanner</h1>
+            <p class="brand-subtitle">Premium Prosthodontic Workflow System</p>
+          </div>
+        </a>
+
+        <div class="ms-auto d-none d-lg-flex align-items-center gap-3">
+          <a href="index.html" class="nav-link-lite">Home</a>
+          <a href="register.html" class="nav-link-lite">Create Account</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Login Section -->
+  <main class="login-page">
+    <div class="container">
+      <div class="row justify-content-center align-items-center g-4">
+
+        <div class="col-xl-11">
+          <div class="login-shell">
+
+            <!-- Left Premium Panel -->
+            <div class="login-showcase">
+              <div class="showcase-badge">
+                <i class="bi bi-shield-check"></i>
+                Secure Clinical Access
+              </div>
+
+              <h2 class="showcase-title">
+                Precision planning for
+                <span>modern prosthodontic care</span>
+              </h2>
+
+              <p class="showcase-text">
+                Access your protected clinical workspace to manage patient cases,
+                review imaging, track medical history, and continue digital treatment planning
+                through a refined premium interface.
+              </p>
+
+              <div class="showcase-cards">
+                <div class="mini-feature">
+                  <div class="mini-icon">
+                    <i class="bi bi-ui-checks-grid"></i>
+                  </div>
+                  <div>
+                    <h6>Guided Clinical Workflow</h6>
+                    <p>Structured multi-step patient case registration</p>
+                  </div>
+                </div>
+
+                <div class="mini-feature">
+                  <div class="mini-icon">
+                    <i class="bi bi-images"></i>
+                  </div>
+                  <div>
+                    <h6>Imaging Integration</h6>
+                    <p>Organized upload and review of OPG, CBCT and scans</p>
+                  </div>
+                </div>
+
+                <div class="mini-feature">
+                  <div class="mini-icon">
+                    <i class="bi bi-person-vcard"></i>
+                  </div>
+                  <div>
+                    <h6>Patient Management</h6>
+                    <p>Searchable profiles and comprehensive clinical records</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="trust-strip">
+                <span><i class="bi bi-check-circle-fill"></i> Secure access</span>
+                <span><i class="bi bi-check-circle-fill"></i> Doctor-focused UI</span>
+                <span><i class="bi bi-check-circle-fill"></i> Responsive experience</span>
+              </div>
+            </div>
+
+            <!-- Right Form Panel -->
+            <div class="login-panel">
+              <div class="panel-header text-center">
+                <div class="panel-avatar">
+                  <i class="bi bi-person-circle"></i>
+                </div>
+                <h3>Professional Sign In</h3>
+                <p>Enter your credentials to continue to your secure workspace</p>
+              </div>
+
+              <form id="loginForm" novalidate>
+                <div class="form-block">
+                  <label for="email" class="form-label premium-label">Email Address or Username</label>
+                  <div class="premium-input-wrap">
+                    <span class="input-icon"><i class="bi bi-envelope-fill"></i></span>
+                    <input
+                      type="text"
+                      id="email"
+                      class="premium-input"
+                      placeholder="Enter your professional email or username"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-block">
+                  <label for="password" class="form-label premium-label">Password</label>
+                  <div class="premium-input-wrap">
+                    <span class="input-icon"><i class="bi bi-lock-fill"></i></span>
+                    <input
+                      type="password"
+                      id="password"
+                      class="premium-input password-input"
+                      placeholder="Enter your password"
+                      required
+                    />
+                    <button type="button" class="password-toggle" id="togglePassword" aria-label="Toggle password visibility">
+                      <i class="bi bi-eye-fill"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-row-premium">
+                  <div class="form-check premium-check">
+                    <input class="form-check-input" type="checkbox" id="rememberMe" />
+                    <label class="form-check-label" for="rememberMe">
+                      Keep me signed in on this device
+                    </label>
+                  </div>
+
+                  <a href="forgot-password.html" class="text-link-premium">
+                    Recover access
+                  </a>
+                </div>
+
+                <button type="submit" class="btn btn-signin w-100">
+                  <i class="bi bi-box-arrow-in-right me-2"></i>
+                  Sign In Securely
+                </button>
+
+                <div class="divider-wrap">
+                  <span>Professional Access</span>
+                </div>
+
+                <div class="secondary-actions">
+                  <a href="register.html" class="btn btn-create-account w-100">
+                    <i class="bi bi-person-plus-fill me-2"></i>
+                    Create Professional Account
+                  </a>
+
+                  <a href="index.html" class="subtle-link">
+                    <i class="bi bi-arrow-left me-2"></i>
+                    Return to ProsthoPlanner
+                  </a>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Login JS -->
+  <script src="login.js"></script>
+</body>
+</html>
